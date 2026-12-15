@@ -10,7 +10,7 @@ body {
 }
 #game {
   margin: 4px;
-  border: 12px solid #b8860b;
+  border: 12px solid #DAA520;
   left: 0;
   position: absolute;
   background-image: url("starrynight.jpg");
