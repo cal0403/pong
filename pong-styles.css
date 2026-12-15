@@ -10,24 +10,23 @@ body {
 }
 #game {
   margin: 4px;
-  border: 5px solid black;
+  border: 12px solid #b8860b;
   left: 0;
   position: absolute;
-  background-image: url("starrynight.png");
+  background-image: url("starrynight.jpg");
   background-size: cover;
 }
 
 #left-paddle {
-  background-color: yellow;
+  background-color: #f4d03f;
   left: 10px;
-  height: 25px;
+  border-radius: 6px;
 }
 
 #right-paddle {
-  background-color: black;
+  background-color: #2e86c1;
   right: 10px;
- 
-  
+  border-radius: 6px;  
 }
 
 #instructions {
@@ -70,15 +69,16 @@ body {
 
 .paddle {
   top: 0;
-  width: 5px;
+  width: 12px;
   position: absolute;
 }
 
 .ball {
-  width: 15px;
-  height: 15px;
-  background-color: yellow;
-  border-radius: 10px;
+  width: 18px;
+  height: 18px;
+  background-color: #fff5b0;
+  border-radius: 50%;
+  box-shadow: 0 0 12px 6px #f4d03f;
   position: absolute;
   left: 50px;
   top: 50px;
@@ -87,8 +87,10 @@ body {
 .score {
   display: block;
   position: absolute;
-  font-family: Arial, Helvetica, sans-serif;
-  color: red;
+  font-family: "Brush Script MT", cursive;
+  font-size: 48px;
+  color: #f4d03f;
+  text-shadow: 2px 2px 4px #1b2631;
   top: 0;
 }
 
