@@ -101,15 +101,3 @@ body {
 #right-score {
   right: 30%;
 }
-
-.trail {
-  position: absolute;
-  width: 18px;
-  height: 18px;
-  border-radius: 50%;
-  background-color: #fff5b0;
-  box-shadow: 0 0 10px 4px #f4d03f;
-  opacity: 0.7;
-  pointer-events: none;
-  transition: opacity 0.4s linear, transform 0.4s linear;
-}
